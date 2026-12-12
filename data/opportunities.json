@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T00:32:35.528323+00:00",
+  "generated_at": "2026-12-12T23:07:35.666619+00:00",
   "opportunities": [
     {
       "category": "advertised_phd",
@@ -420,10 +420,10 @@
     },
     {
       "source": "Macquarie · Research Scholarship listings",
-      "status": "error",
+      "status": "no_vacancies_parsed",
       "found": 0,
       "checked": 0,
-      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search"
+      "message": "No relevant project links found; check institution page structure"
     },
     {
       "source": "University of Southampton · Engineering PhD advertised projects",
@@ -483,10 +483,10 @@
     },
     {
       "source": "Macquarie · National Cochlear Implantation Guidelines PhD",
-      "status": "error",
+      "status": "no_current_vacancy",
       "found": 0,
-      "checked": 0,
-      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/national-cochlear-implantatio"
+      "checked": 1,
+      "message": "deadline passed"
     },
     {
       "source": "UNSW · Wearable AI for Intelligent Listening",
@@ -628,13 +628,13 @@
     },
     {
       "source": "University of Glasgow · Neuroscience & Psychology PhD projects",
-      "status": "watch_changed",
+      "status": "watch_checked",
       "found": 0,
       "checked": 1,
       "fingerprint": "edf8b7982df533c1",
       "url": "https://www.gla.ac.uk/postgraduate/research/neuroscience/",
       "source_type": "research_project_index",
-      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Official Glasgow PhD project page; many projects are general course proposals rather than funded vacancies."
+      "message": "Monitoring only: Official Glasgow PhD project page; many projects are general course proposals rather than funded vacancies."
     },
     {
       "source": "University of Glasgow · PGR scholarships and funding",
@@ -779,7 +779,7 @@
       "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "c2aba2637272f2eb",
+      "fingerprint": "162b24db5b46a3ba",
       "url": "https://www.postgraduatestudentships.co.uk/funding-opportunities/phd-research-funding",
       "source_type": "phd_funding_watch",
       "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Broader funding index; may include unrelated subjects and generic degree promotions. Review page changes."
@@ -955,7 +955,7 @@
     }
   ],
   "rejected_reasons": {
-    "deadline passed": 5,
+    "deadline passed": 6,
     "no configured research phrase matched": 4,
     "announcement date missing": 44,
     "lab explicitly reports no open positions": 1,
@@ -963,7 +963,7 @@
     "no recruitment evidence": 1
   },
   "page_errors": [],
-  "sources_checked": 97,
+  "sources_checked": 98,
   "regional_counts": {
     "UK": 3,
     "Australia": 1,
