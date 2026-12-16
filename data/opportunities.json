@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:59:39.222277+00:00",
+  "generated_at": "2026-12-16T17:59:31.265372+00:00",
   "opportunities": [
     {
       "category": "advertised_phd",
@@ -129,6 +129,36 @@
     {
       "category": "lab_recruiting",
       "deadline": null,
+      "funding": "Student funding not confirmed",
+      "region": "USA",
+      "verification": "recruitment_claim_needs_confirmation",
+      "summary": "The lab is always interested in hearing from motivated individuals passionate about auditory neuroscience. Students and postdocs interested in basic scientific research are encouraged to reach out to Dr Kirupa Suthakar to inquire about opportunities to contribute. Postdoctoral Fellows We do not currently have any open postdoctoral positions in the lab. Check back in the future! Lab Manager/Research Technicians We do not currently have any open lab manager/research technician positions in the lab. Check back soon! Graduate Students We are currently accepting graduate students. Prospective students should email Dr Suthakar with a copy of their CV, academic transcript and one-page cover letter ",
+      "profile_matches": [
+        {
+          "id": "hearing-science",
+          "name": "Audiology & Hearing Sciences",
+          "tier": "core",
+          "matched_phrase": "Auditory",
+          "score": 100
+        }
+      ],
+      "relevance_score": 100,
+      "fit_note": null,
+      "id": "1480689a6a83bea0d64d",
+      "title": "UT Dallas · Descending Auditory Circuits Lab",
+      "url": "https://labs.utdallas.edu/daclab/join/",
+      "source": "UT Dallas · Descending Auditory Circuits Lab",
+      "last_checked": "2026-12-16",
+      "first_seen": "2026-10-27",
+      "evidence": "Original institutional page checked; always confirm status and funding with the university",
+      "recruitment_evidence": "accepting graduate students. Prospective students should email Dr Suthakar with a copy of their CV, academic transcript and one-page cover letter describing research interest and relevant previous",
+      "intake": null,
+      "supervisor": "Dr Kirupa Suthakar",
+      "deadline_note": null
+    },
+    {
+      "category": "lab_recruiting",
+      "deadline": null,
       "funding": "Student funding mentioned; verify terms",
       "region": "USA",
       "verification": "recruitment_claim_needs_confirmation",
@@ -250,6 +280,36 @@
       "category": "lab_recruiting",
       "deadline": null,
       "funding": "Student funding not confirmed",
+      "region": "New Zealand",
+      "verification": "recruitment_claim_needs_confirmation",
+      "summary": "Opportunities Positions are available for talented students to pursue postgraduate degrees, namely Master's of Engineering (ME) and Doctor of Philosophy (PhD). The Communication Acoustics Lab (CAL) is seeking motivated students with strong academic background having interests in the field of digital signal processing, acoustics, the science of hearing, linguistics and psychology. Applicants should hold or be studying towards relevant engineering/science degrees such as Electrical/Electronics/Computer Engineering, Mechatronics Engineering and Computer Science. Applications from non-engineering (e.g. psychology and linguistics) may also be considered for some multi-disciplinary research projec",
+      "profile_matches": [
+        {
+          "id": "hearing-science",
+          "name": "Audiology & Hearing Sciences",
+          "tier": "core",
+          "matched_phrase": "hearing",
+          "score": 100
+        }
+      ],
+      "relevance_score": 100,
+      "fit_note": null,
+      "id": "f8f79be83124a54f2db8",
+      "title": "University of Auckland · Communication Acoustics Lab",
+      "url": "https://www.cal.auckland.ac.nz/opportunities/",
+      "source": "University of Auckland · Communication Acoustics Lab",
+      "last_checked": "2026-12-16",
+      "first_seen": "2026-10-27",
+      "evidence": "Original institutional page checked; always confirm status and funding with the university",
+      "recruitment_evidence": "Opportunities Positions are available for talented students to pursue postgraduate degrees, namely Master's of Engineering (ME) and Doctor of Philosophy (PhD). The Communication Acoustics Lab (CAL) is seeking motivated students with strong academic background having interests in ",
+      "intake": null,
+      "supervisor": "Dr Yusuke Hioka",
+      "deadline_note": null
+    },
+    {
+      "category": "lab_recruiting",
+      "deadline": null,
+      "funding": "Student funding not confirmed",
       "region": "Hong Kong",
       "verification": "recruitment_claim_needs_confirmation",
       "summary": "The Laboratory for Language, Learning, and the Brain | The Department of Linguistics and Modern Languages, CUHK | Jobs Home Announcements Publications Media MRI People Current Lab alumni Join Us Baby Lab Contact us Join Us Thank you for your interest in joining our lab! See our lab alumni PhD Studies | Postdocs | Others PhD Studies We are accepting PhD students for the upcoming academic year. It is possible to apply directly to the PhD program in Linguistics or Psychology with only an undergraduate degree. We do not accept MPhil students into the lab. The application deadline is around Nov. Please also apply for the Hong Kong PhD Fellowship Scheme and list CUHK as your first choice for full ",
@@ -305,66 +365,6 @@
       "intake": null,
       "supervisor": null,
       "deadline_note": null
-    },
-    {
-      "category": "lab_recruiting",
-      "deadline": null,
-      "funding": "Student funding not confirmed",
-      "region": "USA",
-      "verification": "recheck_required",
-      "summary": "The lab is always interested in hearing from motivated individuals passionate about auditory neuroscience. Students and postdocs interested in basic scientific research are encouraged to reach out to Dr Kirupa Suthakar to inquire about opportunities to contribute. Postdoctoral Fellows We do not currently have any open postdoctoral positions in the lab. Check back in the future! Lab Manager/Research Technicians We do not currently have any open lab manager/research technician positions in the lab. Check back soon! Graduate Students We are currently accepting graduate students. Prospective students should email Dr Suthakar with a copy of their CV, academic transcript and one-page cover letter ",
-      "profile_matches": [
-        {
-          "id": "hearing-science",
-          "name": "Audiology & Hearing Sciences",
-          "tier": "core",
-          "matched_phrase": "Auditory",
-          "score": 100
-        }
-      ],
-      "relevance_score": 100,
-      "fit_note": null,
-      "id": "1480689a6a83bea0d64d",
-      "title": "UT Dallas · Descending Auditory Circuits Lab",
-      "url": "https://labs.utdallas.edu/daclab/join/",
-      "source": "UT Dallas · Descending Auditory Circuits Lab",
-      "last_checked": "2026-12-15",
-      "first_seen": "2026-10-27",
-      "evidence": "Original institutional page checked; always confirm status and funding with the university",
-      "recruitment_evidence": "accepting graduate students. Prospective students should email Dr Suthakar with a copy of their CV, academic transcript and one-page cover letter describing research interest and relevant previous",
-      "intake": null,
-      "supervisor": "Dr Kirupa Suthakar",
-      "deadline_note": null
-    },
-    {
-      "category": "lab_recruiting",
-      "deadline": null,
-      "funding": "Student funding not confirmed",
-      "region": "New Zealand",
-      "verification": "recheck_required",
-      "summary": "Opportunities Positions are available for talented students to pursue postgraduate degrees, namely Master's of Engineering (ME) and Doctor of Philosophy (PhD). The Communication Acoustics Lab (CAL) is seeking motivated students with strong academic background having interests in the field of digital signal processing, acoustics, the science of hearing, linguistics and psychology. Applicants should hold or be studying towards relevant engineering/science degrees such as Electrical/Electronics/Computer Engineering, Mechatronics Engineering and Computer Science. Applications from non-engineering (e.g. psychology and linguistics) may also be considered for some multi-disciplinary research projec",
-      "profile_matches": [
-        {
-          "id": "hearing-science",
-          "name": "Audiology & Hearing Sciences",
-          "tier": "core",
-          "matched_phrase": "hearing",
-          "score": 100
-        }
-      ],
-      "relevance_score": 100,
-      "fit_note": null,
-      "id": "f8f79be83124a54f2db8",
-      "title": "University of Auckland · Communication Acoustics Lab",
-      "url": "https://www.cal.auckland.ac.nz/opportunities/",
-      "source": "University of Auckland · Communication Acoustics Lab",
-      "last_checked": "2026-12-15",
-      "first_seen": "2026-10-27",
-      "evidence": "Original institutional page checked; always confirm status and funding with the university",
-      "recruitment_evidence": "Opportunities Positions are available for talented students to pursue postgraduate degrees, namely Master's of Engineering (ME) and Doctor of Philosophy (PhD). The Communication Acoustics Lab (CAL) is seeking motivated students with strong academic background having interests in ",
-      "intake": null,
-      "supervisor": "Dr Yusuke Hioka",
-      "deadline_note": null
     }
   ],
   "source_health": [
@@ -419,10 +419,10 @@
     },
     {
       "source": "Macquarie · Research Scholarship listings",
-      "status": "no_vacancies_parsed",
+      "status": "error",
       "found": 0,
       "checked": 0,
-      "message": "No relevant project links found; check institution page structure"
+      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search"
     },
     {
       "source": "University of Southampton · Engineering PhD advertised projects",
@@ -433,10 +433,10 @@
     },
     {
       "source": "BAA · PhD opportunities directory",
-      "status": "no_vacancies_parsed",
+      "status": "error",
       "found": 0,
       "checked": 0,
-      "message": "No relevant project links found; check institution page structure"
+      "message": "401 Client Error: Unauthorized for url: https://baaudiology.org/careers/phd-opportunities/"
     },
     {
       "source": "University of Nottingham · Studentship vacancies",
@@ -482,10 +482,10 @@
     },
     {
       "source": "Macquarie · National Cochlear Implantation Guidelines PhD",
-      "status": "no_current_vacancy",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "message": "deadline passed"
+      "checked": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/national-cochlear-implantatio"
     },
     {
       "source": "UNSW · Wearable AI for Intelligent Listening",
@@ -537,13 +537,13 @@
     },
     {
       "source": "British Society of Audiology · Research funding",
-      "status": "watch_checked",
+      "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "29ed2f650abfa0fb",
+      "fingerprint": "ab1560fe2de14719",
       "url": "https://www.thebsa.org.uk/research/research-funding/",
       "source_type": "research_funding",
-      "message": "Monitoring only: Small grants and PhD top-ups; some restricted to BSA members. Not full PhD vacancies."
+      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Small grants and PhD top-ups; some restricted to BSA members. Not full PhD vacancies."
     },
     {
       "source": "British Cochlear Implant Group · Vacancies",
@@ -557,23 +557,19 @@
     },
     {
       "source": "British Academy of Audiology · Vacancies",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "d2d139b12de66ff7",
-      "url": "https://baaudiology.org/careers/vacancies/",
+      "checked": 0,
       "source_type": "clinical_and_research_jobs",
-      "message": "Monitoring only: Mostly clinical/professional posts; only true PhD adverts can enter opportunity feed."
+      "message": "401 Client Error: Unauthorized for url: https://baaudiology.org/careers/vacancies/"
     },
     {
       "source": "Nottingham NIHR Biomedical Research Centre · Hearing",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "e002e68cbc2e8a94",
-      "url": "https://nottinghambrc.nihr.ac.uk/research/hearing/68-clinical-hearing-sciences/282-clinical-hearing-sciences",
+      "checked": 0,
       "source_type": "research_watch",
-      "message": "Monitoring only: Hearing and tinnitus programme. Monitored for changes; not a vacancy feed."
+      "message": "401 Client Error: Unauthorized for url: https://nottinghambrc.nihr.ac.uk/research/hearing/68-clinical-hearing-sciences/282-clinical-hearing-sciences"
     },
     {
       "source": "Queen Margaret University · Funded PhD opportunities",
@@ -597,13 +593,13 @@
     },
     {
       "source": "University of Edinburgh · Acoustics & Audio PhD",
-      "status": "watch_checked",
+      "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "b6cfcf1132d7d76c",
+      "fingerprint": "ab1560fe2de14719",
       "url": "https://www.acoustics.ed.ac.uk/postgrad-opportunities/",
       "source_type": "research_watch",
-      "message": "Monitoring only: Group welcomes PhD enquiries; funding not assumed."
+      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Group welcomes PhD enquiries; funding not assumed."
     },
     {
       "source": "University of Strathclyde · PhD opportunities",
@@ -667,53 +663,43 @@
     },
     {
       "source": "University of Sheffield · Hearing and Balance opportunities",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "1c8bd2ec47186cb3",
-      "url": "https://sheffield.ac.uk/hearing/opportunities",
+      "checked": 0,
       "source_type": "lab_enquiries_watch",
-      "message": "Monitoring only: Hearing research group invites PhD enquiries; listed current roles may be postdoctoral only."
+      "message": "HTTPSConnectionPool(host='sheffield.ac.uk', port=443): Read timed out. (read timeout=18)"
     },
     {
       "source": "University of Sheffield · Health PhD opportunities",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "95728cb93a7d2439",
-      "url": "https://sheffield.ac.uk/health/study/postgraduate/phd-opportunities-projects",
+      "checked": 0,
       "source_type": "embedded_listing_watch",
-      "message": "Monitoring only: Current PhD index uses FindAPhD; page changes monitored, not claimed as parsed vacancies."
+      "message": "HTTPSConnectionPool(host='sheffield.ac.uk', port=443): Read timed out. (read timeout=18)"
     },
     {
       "source": "University of Salford · Acoustics doctoral opportunities",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "689a498b791da912",
-      "url": "https://acoustics.salford.ac.uk/study/acoustic-phd-opportunities/",
+      "checked": 0,
       "source_type": "doctoral_programme_watch",
-      "message": "Monitoring only: LAURA and Sound Futures doctoral pathways, not a specific open vacancy."
+      "message": "403 Client Error: Forbidden for url: https://acoustics.salford.ac.uk/study/acoustic-phd-opportunities/"
     },
     {
       "source": "Salford · Sustainable Sound Futures doctoral recruitment",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "2df024ef4709408b",
-      "url": "https://soundfutures.salford.ac.uk/apply/",
+      "checked": 0,
       "source_type": "funding_watch",
-      "message": "Monitoring only: 2027 project list scheduled for 2 November 2026; currently says not accepting applications."
+      "message": "403 Client Error: Forbidden for url: https://soundfutures.salford.ac.uk/apply/"
     },
     {
       "source": "Salford · LAURA aural diversity PhD recruitment",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "5327b9c111855f23",
-      "url": "https://laura.salford.ac.uk/apply/apply-for-a-phd/",
+      "checked": 0,
       "source_type": "funding_watch",
-      "message": "Monitoring only: Page explicitly states last application cycle closed; monitor for next call."
+      "message": "403 Client Error: Forbidden for url: https://laura.salford.ac.uk/apply/apply-for-a-phd/"
     },
     {
       "source": "Swansea University · Research scholarships",
@@ -778,7 +764,7 @@
       "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "77e857b07a62d149",
+      "fingerprint": "22bd705024d2d0a5",
       "url": "https://www.postgraduatestudentships.co.uk/funding-opportunities/phd-research-funding",
       "source_type": "phd_funding_watch",
       "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Broader funding index; may include unrelated subjects and generic degree promotions. Review page changes."
@@ -829,10 +815,9 @@
     },
     {
       "source": "UT Dallas · Descending Auditory Circuits Lab",
-      "status": "error",
-      "found": 0,
-      "checked": 0,
-      "message": "HTTPSConnectionPool(host='labs.utdallas.edu', port=443): Max retries exceeded with url: /daclab/join/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='labs"
+      "status": "review_lead",
+      "found": 1,
+      "checked": 1
     },
     {
       "source": "Illinois · Auditory Cognitive Neuroscience Lab",
@@ -869,10 +854,10 @@
     },
     {
       "source": "UT Dallas · Neuroaudiology Lab",
-      "status": "error",
+      "status": "no_confirmed_opening",
       "found": 0,
-      "checked": 0,
-      "message": "HTTPSConnectionPool(host='labs.utdallas.edu', port=443): Max retries exceeded with url: /neuro-aud-lab/positions/ (Caused by ConnectTimeoutError(<HTTPSConnectio"
+      "checked": 1,
+      "message": "no explicit lab recruitment"
     },
     {
       "source": "Duke · Auditory & Communication Systems Lab",
@@ -909,10 +894,9 @@
     },
     {
       "source": "University of Auckland · Communication Acoustics Lab",
-      "status": "error",
-      "found": 0,
-      "checked": 0,
-      "message": "HTTPSConnectionPool(host='www.cal.auckland.ac.nz', port=443): Max retries exceeded with url: /opportunities/ (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
+      "status": "review_lead",
+      "found": 1,
+      "checked": 1
     },
     {
       "source": "CUHK Hong Kong · Language, Learning and Brain Lab",
@@ -956,21 +940,22 @@
     }
   ],
   "rejected_reasons": {
-    "deadline passed": 6,
+    "deadline passed": 5,
     "no configured research phrase matched": 4,
     "announcement date missing": 44,
     "lab explicitly reports no open positions": 1,
+    "no explicit lab recruitment": 1,
     "no recruitment evidence": 1
   },
   "page_errors": [],
-  "sources_checked": 95,
+  "sources_checked": 90,
   "regional_counts": {
     "UK": 3,
     "Australia": 1,
     "USA": 5,
     "Canada": 1,
-    "Hong Kong": 1,
-    "New Zealand": 1
+    "New Zealand": 1,
+    "Hong Kong": 1
   },
   "search_profiles": {
     "schema_version": 1,
