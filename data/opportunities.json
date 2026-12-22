@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T16:54:05.853148+00:00",
+  "generated_at": "2026-12-22T15:02:27.163346+00:00",
   "opportunities": [
     {
       "category": "advertised_phd",
@@ -24,42 +24,12 @@
       "title": "The attentive ear: AI to decode listening fatigue from wearables",
       "url": "https://www.southampton.ac.uk/study/postgraduate-research/projects/the-attentive-ear-ai-to-decode-listening-fatigue-from",
       "source": "Southampton · The Attentive Ear: Listening Fatigue (Official PhD Advert)",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "Study View all courses Taught postgraduate study Postgraduate taught degree courses Online master's degrees Postgraduate taught tuition fees Funding your postgraduate taught studies Pre-masters for international students How to apply for a postgraduate taught degree Postgraduate ",
       "intake": null,
       "supervisor": "Dr Stefan Bleeck Professor",
-      "deadline_note": null
-    },
-    {
-      "category": "advertised_phd",
-      "deadline": "2026-12-21",
-      "funding": "Funding described (verify eligibility)",
-      "region": "UK",
-      "verification": "deadline_verified",
-      "summary": "Remote Media URL Opportunity The UCL Deafness, Cognition and Language Research Centre invites expressions of interest from highly motivated students who wish to undertake a PhD project through one of its associated degree programmes. DCAL brings together linguists, psychologists and neuroscientists studying language, cognition and the brain from the perspectives of deafness and deaf ways of communicating. Funding and Science Communication Officer role The funding package is expected to cover a stipend and tuition fees for four years, subject to final confirmation by UCL. It includes 180 hours of work each year as DCAL Science Communication Officer, equivalent to roughly half a day each week.",
-      "profile_matches": [
-        {
-          "id": "hearing-science",
-          "name": "Audiology & Hearing Sciences",
-          "tier": "core",
-          "matched_phrase": "hearing",
-          "score": 100
-        }
-      ],
-      "relevance_score": 100,
-      "fit_note": null,
-      "id": "e9eba916a0a2ccf3c14a",
-      "title": "DCAL PhD Funding and Demonstratorship 2027",
-      "url": "https://www.ucl.ac.uk/brain-sciences/deafness-cognition-and-language-research-centre-dcal/dcal-phd-funding-and-demonstratorship-science-communication-officer-2027",
-      "source": "UCL · Deafness, Cognition and Language PhD Funding",
-      "last_checked": "2026-12-21",
-      "first_seen": "2026-11-20",
-      "evidence": "Original institutional page checked; always confirm status and funding with the university",
-      "recruitment_evidence": "Remote Media URL Opportunity The UCL Deafness, Cognition and Language Research Centre invites expressions of interest from highly motivated students who wish to undertake a PhD project through one of its associated degree programmes. DCAL brings together linguists, psychologists ",
-      "intake": null,
-      "supervisor": "Dr Kearsy Cormier",
       "deadline_note": null
     }
   ],
@@ -86,7 +56,7 @@
       "title": "PhD: Wearable AI for Intelligent Listening",
       "url": "https://www.unsw.edu.au/research/hdr/our-projects/wearable-ai-for-intelligent-listening",
       "source": "UNSW · Wearable AI for Intelligent Listening",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "Skip to Main Content Type in a search term Search Follow Follow LinkedIn Facebook Instagram TikTok YouTube Wearable AI for Intelligent Listening UNSW Scientia PhD Project This project is part of the UNSW Scientia PhD Scholarship Scheme Successful applicants will receive an annual",
@@ -95,6 +65,36 @@
       "deadline_note": null,
       "eligibility_note": "Domestic/home applicants only: check eligibility",
       "funding_note": "$39,991 per annum"
+    },
+    {
+      "category": "advertised_phd",
+      "deadline": null,
+      "funding": "Funding described (verify eligibility)",
+      "region": "UK",
+      "verification": "review_required",
+      "summary": "Remote Media URL Opportunity The UCL Deafness, Cognition and Language Research Centre invites expressions of interest from highly motivated students who wish to undertake a PhD project through one of its associated degree programmes. DCAL brings together linguists, psychologists and neuroscientists studying language, cognition and the brain from the perspectives of deafness and deaf ways of communicating. Funding and Science Communication Officer role The funding package is expected to cover a stipend and tuition fees for four years, subject to final confirmation by UCL. It includes 180 hours of work each year as DCAL Science Communication Officer, equivalent to roughly half a day each week.",
+      "profile_matches": [
+        {
+          "id": "hearing-science",
+          "name": "Audiology & Hearing Sciences",
+          "tier": "core",
+          "matched_phrase": "hearing",
+          "score": 100
+        }
+      ],
+      "relevance_score": 100,
+      "fit_note": null,
+      "id": "e9eba916a0a2ccf3c14a",
+      "title": "DCAL PhD Funding and Demonstratorship 2027",
+      "url": "https://www.ucl.ac.uk/brain-sciences/deafness-cognition-and-language-research-centre-dcal/dcal-phd-funding-and-demonstratorship-science-communication-officer-2027",
+      "source": "UCL · Deafness, Cognition and Language PhD Funding",
+      "last_checked": "2026-12-22",
+      "first_seen": "2026-11-20",
+      "evidence": "Original institutional page checked; always confirm status and funding with the university",
+      "recruitment_evidence": "Remote Media URL Opportunity The UCL Deafness, Cognition and Language Research Centre invites expressions of interest from highly motivated students who wish to undertake a PhD project through one of its associated degree programmes. DCAL brings together linguists, psychologists ",
+      "intake": null,
+      "supervisor": "Dr Kearsy Cormier",
+      "deadline_note": null
     },
     {
       "category": "advertised_phd",
@@ -118,7 +118,7 @@
       "title": "DPhil studentship in closed-loop auditory stimulation during sleep",
       "url": "https://www.bndu.ox.ac.uk/phd",
       "source": "Oxford · Closed-loop Auditory Stimulation DPhil",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-12-07",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "PhD Studentships at the Brain Network Dynamics Unit A brief introduction The Unit hosts PhD students for research projects aligned to empirical neuroscience, computational neuroscience, biomedical engineering, and experimental medicine with a focus on neurological a",
@@ -148,7 +148,7 @@
       "title": "UT Dallas · Descending Auditory Circuits Lab",
       "url": "https://labs.utdallas.edu/daclab/join/",
       "source": "UT Dallas · Descending Auditory Circuits Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "accepting graduate students. Prospective students should email Dr Suthakar with a copy of their CV, academic transcript and one-page cover letter describing research interest and relevant previous",
@@ -178,7 +178,7 @@
       "title": "Illinois · Auditory Cognitive Neuroscience Lab",
       "url": "https://publish.illinois.edu/acnlab-shs-ahs/join-the-lab/",
       "source": "Illinois · Auditory Cognitive Neuroscience Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "PhD Opportunities Within Our Lab The Auditory Cognitive Neuroscience Lab is seeking candidates for a PhD program who are interested in auditory processing, specifically related to hearing impairment, aging, tinnitus, hyperacusis and misophonia",
@@ -208,7 +208,7 @@
       "title": "Indiana University · CARES Lab",
       "url": "https://www.indianacareslab.org/",
       "source": "Indiana University · CARES Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "recruiting PhD students for Fall 2027! Check out Indiana University’s PhD Program SLHS PhD Program Reach out to Dr. Gustafson to show your interest Email Dr. Gustafson Interested in participati",
@@ -238,7 +238,7 @@
       "title": "Duke · Auditory & Communication Systems Lab",
       "url": "https://headnecksurgery.duke.edu/divisions/communication-sciences/research/research-laboratories/auditory-and-communication-systems",
       "source": "Duke · Auditory & Communication Systems Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "seeking graduate students interested in studying auditory physiology, animal behavior, neural computation, or cochlear implants. We have openings of undergraduate students interested in getting i",
@@ -268,7 +268,7 @@
       "title": "McGill · Cochlear Implant & Auditory Neuroscience Lab",
       "url": "https://www.mcgill.ca/surgicalandinterventionalsciences/alexandre-lehmann-phd",
       "source": "McGill · Cochlear Implant & Auditory Neuroscience Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "Alexandre Lehmann (PhD) | Surgical and Interventional Sciences - McGill University McGill University Department of Surgery Surgical and Interventional Sciences Enter your keywords Main navigation Home About SIS Programs Admissions & Applying Faculty Research News & Events Student",
@@ -298,12 +298,42 @@
       "title": "University of Auckland · Communication Acoustics Lab",
       "url": "https://www.cal.auckland.ac.nz/opportunities/",
       "source": "University of Auckland · Communication Acoustics Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "Opportunities Positions are available for talented students to pursue postgraduate degrees, namely Master's of Engineering (ME) and Doctor of Philosophy (PhD). The Communication Acoustics Lab (CAL) is seeking motivated students with strong academic background having interests in ",
       "intake": null,
       "supervisor": "Dr Yusuke Hioka",
+      "deadline_note": null
+    },
+    {
+      "category": "lab_recruiting",
+      "deadline": null,
+      "funding": "Student funding not confirmed",
+      "region": "Hong Kong",
+      "verification": "recruitment_claim_needs_confirmation",
+      "summary": "The Laboratory for Language, Learning, and the Brain | The Department of Linguistics and Modern Languages, CUHK | Jobs Home Announcements Publications Media MRI People Current Lab alumni Join Us Baby Lab Contact us Join Us Thank you for your interest in joining our lab! See our lab alumni PhD Studies | Postdocs | Others PhD Studies We are accepting PhD students for the upcoming academic year. It is possible to apply directly to the PhD program in Linguistics or Psychology with only an undergraduate degree. We do not accept MPhil students into the lab. The application deadline is around Nov. Please also apply for the Hong Kong PhD Fellowship Scheme and list CUHK as your first choice for full ",
+      "profile_matches": [
+        {
+          "id": "hearing-science",
+          "name": "Audiology & Hearing Sciences",
+          "tier": "core",
+          "matched_phrase": "hearing loss",
+          "score": 100
+        }
+      ],
+      "relevance_score": 100,
+      "fit_note": null,
+      "id": "9615099d4799f39461d7",
+      "title": "CUHK Hong Kong · Language, Learning and Brain Lab",
+      "url": "https://brain.cuhk.edu.hk/joinus.html",
+      "source": "CUHK Hong Kong · Language, Learning and Brain Lab",
+      "last_checked": "2026-12-22",
+      "first_seen": "2026-10-27",
+      "evidence": "Original institutional page checked; always confirm status and funding with the university",
+      "recruitment_evidence": "accepting PhD students for the upcoming academic year. It is possible to apply directly to the PhD program in Linguistics or Psychology with only an undergraduate degree. We do not accept",
+      "intake": null,
+      "supervisor": null,
       "deadline_note": null
     },
     {
@@ -328,40 +358,10 @@
       "title": "Purdue · Auditory Neurophysiology and Modeling Lab",
       "url": "https://engineering.purdue.edu/HeinzLab/jointhelab",
       "source": "Purdue · Auditory Neurophysiology and Modeling Lab",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-22",
       "first_seen": "2026-10-27",
       "evidence": "Original institutional page checked; always confirm status and funding with the university",
       "recruitment_evidence": "Join the Lab We are always looking for highly motivated and focused students (undergrad and grad [MS, AuD, and PhD]) and post-docs to join the lab. Please contact Mike Heinz directly to discuss your interests and background (attach CV, and describe your interests in our lab). For",
-      "intake": null,
-      "supervisor": null,
-      "deadline_note": null
-    },
-    {
-      "category": "lab_recruiting",
-      "deadline": null,
-      "funding": "Student funding not confirmed",
-      "region": "Hong Kong",
-      "verification": "recheck_required",
-      "summary": "The Laboratory for Language, Learning, and the Brain | The Department of Linguistics and Modern Languages, CUHK | Jobs Home Announcements Publications Media MRI People Current Lab alumni Join Us Baby Lab Contact us Join Us Thank you for your interest in joining our lab! See our lab alumni PhD Studies | Postdocs | Others PhD Studies We are accepting PhD students for the upcoming academic year. It is possible to apply directly to the PhD program in Linguistics or Psychology with only an undergraduate degree. We do not accept MPhil students into the lab. The application deadline is around Nov. Please also apply for the Hong Kong PhD Fellowship Scheme and list CUHK as your first choice for full ",
-      "profile_matches": [
-        {
-          "id": "hearing-science",
-          "name": "Audiology & Hearing Sciences",
-          "tier": "core",
-          "matched_phrase": "hearing loss",
-          "score": 100
-        }
-      ],
-      "relevance_score": 100,
-      "fit_note": null,
-      "id": "9615099d4799f39461d7",
-      "title": "CUHK Hong Kong · Language, Learning and Brain Lab",
-      "url": "https://brain.cuhk.edu.hk/joinus.html",
-      "source": "CUHK Hong Kong · Language, Learning and Brain Lab",
-      "last_checked": "2026-12-20",
-      "first_seen": "2026-10-27",
-      "evidence": "Original institutional page checked; always confirm status and funding with the university",
-      "recruitment_evidence": "accepting PhD students for the upcoming academic year. It is possible to apply directly to the PhD program in Linguistics or Psychology with only an undergraduate degree. We do not accept",
       "intake": null,
       "supervisor": null,
       "deadline_note": null
@@ -419,10 +419,10 @@
     },
     {
       "source": "Macquarie · Research Scholarship listings",
-      "status": "no_vacancies_parsed",
+      "status": "error",
       "found": 0,
       "checked": 0,
-      "message": "No relevant project links found; check institution page structure"
+      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search"
     },
     {
       "source": "University of Southampton · Engineering PhD advertised projects",
@@ -433,10 +433,10 @@
     },
     {
       "source": "BAA · PhD opportunities directory",
-      "status": "no_vacancies_parsed",
+      "status": "error",
       "found": 0,
       "checked": 0,
-      "message": "No relevant project links found; check institution page structure"
+      "message": "401 Client Error: Unauthorized for url: https://baaudiology.org/careers/phd-opportunities/"
     },
     {
       "source": "University of Nottingham · Studentship vacancies",
@@ -482,10 +482,10 @@
     },
     {
       "source": "Macquarie · National Cochlear Implantation Guidelines PhD",
-      "status": "no_current_vacancy",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "message": "deadline passed"
+      "checked": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/national-cochlear-implantatio"
     },
     {
       "source": "UNSW · Wearable AI for Intelligent Listening",
@@ -495,7 +495,7 @@
     },
     {
       "source": "UCL · Deafness, Cognition and Language PhD Funding",
-      "status": "verified",
+      "status": "review_lead",
       "found": 1,
       "checked": 1
     },
@@ -507,10 +507,10 @@
     },
     {
       "source": "BCBL Spain · PhD in Multisensory Perceptual Learning",
-      "status": "no_current_vacancy",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "message": "deadline passed"
+      "checked": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.bcbl.eu/eu/phd-position-making-sense-sensory-world-perceptual-learning-human-brain"
     },
     {
       "source": "Southampton · The Attentive Ear: Listening Fatigue (Official PhD Advert)",
@@ -537,13 +537,13 @@
     },
     {
       "source": "British Society of Audiology · Research funding",
-      "status": "watch_checked",
+      "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "29ed2f650abfa0fb",
+      "fingerprint": "ab1560fe2de14719",
       "url": "https://www.thebsa.org.uk/research/research-funding/",
       "source_type": "research_funding",
-      "message": "Monitoring only: Small grants and PhD top-ups; some restricted to BSA members. Not full PhD vacancies."
+      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Small grants and PhD top-ups; some restricted to BSA members. Not full PhD vacancies."
     },
     {
       "source": "British Cochlear Implant Group · Vacancies",
@@ -557,23 +557,19 @@
     },
     {
       "source": "British Academy of Audiology · Vacancies",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "d2d139b12de66ff7",
-      "url": "https://baaudiology.org/careers/vacancies/",
+      "checked": 0,
       "source_type": "clinical_and_research_jobs",
-      "message": "Monitoring only: Mostly clinical/professional posts; only true PhD adverts can enter opportunity feed."
+      "message": "401 Client Error: Unauthorized for url: https://baaudiology.org/careers/vacancies/"
     },
     {
       "source": "Nottingham NIHR Biomedical Research Centre · Hearing",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "e002e68cbc2e8a94",
-      "url": "https://nottinghambrc.nihr.ac.uk/research/hearing/68-clinical-hearing-sciences/282-clinical-hearing-sciences",
+      "checked": 0,
       "source_type": "research_watch",
-      "message": "Monitoring only: Hearing and tinnitus programme. Monitored for changes; not a vacancy feed."
+      "message": "401 Client Error: Unauthorized for url: https://nottinghambrc.nihr.ac.uk/research/hearing/68-clinical-hearing-sciences/282-clinical-hearing-sciences"
     },
     {
       "source": "Queen Margaret University · Funded PhD opportunities",
@@ -597,13 +593,13 @@
     },
     {
       "source": "University of Edinburgh · Acoustics & Audio PhD",
-      "status": "watch_checked",
+      "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "b6cfcf1132d7d76c",
+      "fingerprint": "ab1560fe2de14719",
       "url": "https://www.acoustics.ed.ac.uk/postgrad-opportunities/",
       "source_type": "research_watch",
-      "message": "Monitoring only: Group welcomes PhD enquiries; funding not assumed."
+      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Group welcomes PhD enquiries; funding not assumed."
     },
     {
       "source": "University of Strathclyde · PhD opportunities",
@@ -667,23 +663,19 @@
     },
     {
       "source": "University of Sheffield · Hearing and Balance opportunities",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "1c8bd2ec47186cb3",
-      "url": "https://sheffield.ac.uk/hearing/opportunities",
+      "checked": 0,
       "source_type": "lab_enquiries_watch",
-      "message": "Monitoring only: Hearing research group invites PhD enquiries; listed current roles may be postdoctoral only."
+      "message": "HTTPSConnectionPool(host='sheffield.ac.uk', port=443): Read timed out. (read timeout=18)"
     },
     {
       "source": "University of Sheffield · Health PhD opportunities",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "95728cb93a7d2439",
-      "url": "https://sheffield.ac.uk/health/study/postgraduate/phd-opportunities-projects",
+      "checked": 0,
       "source_type": "embedded_listing_watch",
-      "message": "Monitoring only: Current PhD index uses FindAPhD; page changes monitored, not claimed as parsed vacancies."
+      "message": "HTTPSConnectionPool(host='sheffield.ac.uk', port=443): Read timed out. (read timeout=18)"
     },
     {
       "source": "University of Salford · Acoustics doctoral opportunities",
@@ -697,13 +689,13 @@
     },
     {
       "source": "Salford · Sustainable Sound Futures doctoral recruitment",
-      "status": "watch_changed",
+      "status": "watch_checked",
       "found": 0,
       "checked": 1,
       "fingerprint": "f24f5686adef07de",
       "url": "https://soundfutures.salford.ac.uk/apply/",
       "source_type": "funding_watch",
-      "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: 2027 project list scheduled for 2 November 2026; currently says not accepting applications."
+      "message": "Monitoring only: 2027 project list scheduled for 2 November 2026; currently says not accepting applications."
     },
     {
       "source": "Salford · LAURA aural diversity PhD recruitment",
@@ -720,7 +712,7 @@
       "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "7460fd9b52439b8c",
+      "fingerprint": "de35bec631948db9",
       "url": "https://www.swansea.ac.uk/postgraduate/scholarships/research/",
       "source_type": "funding_watch",
       "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Searchable scholarships; require hearing relevance and actual PhD advert."
@@ -778,40 +770,34 @@
       "status": "watch_changed",
       "found": 0,
       "checked": 1,
-      "fingerprint": "58f1cecd52bf4c03",
+      "fingerprint": "a5c060c06d921381",
       "url": "https://www.postgraduatestudentships.co.uk/funding-opportunities/phd-research-funding",
       "source_type": "phd_funding_watch",
       "message": "Content changed since last check. Review source for a real PhD vacancy. Monitoring only: Broader funding index; may include unrelated subjects and generic degree promotions. Review page changes."
     },
     {
       "source": "University of Warwick · Life Sciences funded studentships",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "453dbbd908087ea2",
-      "url": "https://warwick.ac.uk/fac/sci/lifesci/study/pgr/studentships/",
+      "checked": 0,
       "source_type": "university_studentships_watch",
-      "message": "Monitoring only: Funded life-science doctoral opportunities, check project relevance and eligibility."
+      "message": "HTTPSConnectionPool(host='warwick.ac.uk', port=443): Max retries exceeded with url: /fac/sci/lifesci/study/pgr/studentships/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='w"
     },
     {
       "source": "University of Warwick · Medical School funded research",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "8b3de2e936a011e6",
-      "url": "https://warwick.ac.uk/fac/sci/med/study/researchdegrees/liveadvertsforfullyfundedprojects/",
+      "checked": 0,
       "source_type": "university_studentships_watch",
-      "message": "Monitoring only: Current adverts page may retain old closing dates; only original project details determine if applications are open."
+      "message": "HTTPSConnectionPool(host='warwick.ac.uk', port=443): Max retries exceeded with url: /fac/sci/med/study/researchdegrees/liveadvertsforfullyfundedprojects/ (Caused by ConnectTimeoutE"
     },
     {
       "source": "University of Warwick · WMG doctoral vacancy index",
-      "status": "watch_checked",
+      "status": "error",
       "found": 0,
-      "checked": 1,
-      "fingerprint": "d24a5bb0fd147e89",
-      "url": "https://warwick.ac.uk/fac/sci/wmg/study/research-degrees/vacancies/",
+      "checked": 0,
       "source_type": "university_studentships_watch",
-      "message": "Monitoring only: Mainly engineering studentships, monitor only; hearing-related matches require individual verification."
+      "message": "HTTPSConnectionPool(host='warwick.ac.uk', port=443): Max retries exceeded with url: /fac/sci/wmg/study/research-degrees/vacancies/ (Caused by ConnectTimeoutError(<HTTPSConnection(h"
     },
     {
       "source": "AUDITORY research recruitment announcements",
@@ -914,10 +900,9 @@
     },
     {
       "source": "CUHK Hong Kong · Language, Learning and Brain Lab",
-      "status": "error",
-      "found": 0,
-      "checked": 0,
-      "message": "HTTPSConnectionPool(host='brain.cuhk.edu.hk', port=443): Max retries exceeded with url: /joinus.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='brain"
+      "status": "review_lead",
+      "found": 1,
+      "checked": 1
     },
     {
       "source": "CUHK · Auditory Neuroscience Group",
@@ -955,7 +940,7 @@
     }
   ],
   "rejected_reasons": {
-    "deadline passed": 4,
+    "deadline passed": 2,
     "no configured research phrase matched": 4,
     "announcement date missing": 44,
     "lab explicitly reports no open positions": 1,
@@ -963,7 +948,7 @@
     "no recruitment evidence": 1
   },
   "page_errors": [],
-  "sources_checked": 95,
+  "sources_checked": 87,
   "regional_counts": {
     "UK": 3,
     "Australia": 1,
